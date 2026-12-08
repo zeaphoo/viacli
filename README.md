@@ -1,5 +1,36 @@
 # viacli
 
+## What is viacli
+
+**A collection of command-line tools that wrap many public APIs — made for agents and humans alike.**
+
+Each capability is its own binary (`viacli-weather`, `viacli-search`, `viacli-hazards`, …): install
+only what you need, ship it anywhere as a static musl executable. Humans get readable text; agents
+get `--outformat json` and `--describe` self-description, plus an NDJSON collector protocol — so a
+tool-calling loop can drive any of them without glue code.
+
+- **Many public APIs, one toolkit** — weather, finance, WeChat / QQ Bot, headless-Chrome fetch, web
+  search, hazards, prediction markets, satellite TLE, RSS, system info, LAN discovery.
+- **For agents** — stable JSON output, self-describing commands, NDJSON streaming.
+- **For humans** — one command, sane text output, no API token needed for most.
+- **One bin per capability** — small, independently installable, static binaries.
+
+## 简介
+
+**把众多公开 API 收进命令行的工具集——智能体和人类共用。**
+
+每个能力都是独立的二进制（`viacli-weather`、`viacli-search`、`viacli-hazards`……）：只装要用的，
+产物是静态 musl 可执行文件，放到哪都能跑。人类拿到可读文本；智能体拿到 `--outformat json`、
+`--describe` 自描述和 NDJSON 采集器协议——工具调用循环不需要写胶水代码就能驱动它们。
+
+- **多个公开 API，一个工具集**：天气、金融、微信 / QQ Bot、无头 Chrome 抓取、网页搜索、
+  灾害、预测市场、卫星 TLE、RSS、系统信息、局域网发现。
+- **给智能体用**：稳定的 JSON 输出、命令自描述、NDJSON 流式协议。
+- **给人用**：一条命令，文本输出直接可读，大部分不需要 API Token。
+- **一个能力一个 bin**：体积小、可单独安装、静态链接。
+
+---
+
 多功能命令行工具集：天气查询、金融数据、微信 iLink、QQ Bot、网页抓取与网页搜索，
 以及一组「采集器（collector）」——灾害、预测市场、卫星、RSS、本机系统信息。
 
